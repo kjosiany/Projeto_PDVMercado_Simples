@@ -1,17 +1,3 @@
-"""
-Sistema de PDV (Ponto de Venda) - Simulação de Caixa de Supermercado
-=====================================================================
-
-Projeto simples desenvolvido para praticar lógica de programação em Python:
-- Dicionários (banco de dados de produtos)
-- Estruturas de repetição (while)
-- Estruturas condicionais (if/elif/else)
-- Funções
-- Formatação de saída no terminal
-
-Autor: (seu nome aqui)
-"""
-
 # ----------------------------------------------------------------------
 # Cadastro de produtos
 # ----------------------------------------------------------------------
