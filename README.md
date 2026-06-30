@@ -11,8 +11,6 @@ no terminal.
 - Leitura contínua de códigos de produtos digitados pelo usuário.
 - Soma automática dos itens no "carrinho de compras".
 - Finalização da compra digitando `F`.
-- Regra de desconto: compras acima de R$ 100,00 recebem **10% de desconto**
-  automaticamente.
 - Cálculo de troco a partir do valor pago em dinheiro.
 - Validação de valores digitados (evita erros com texto inválido).
 - Código organizado em funções, facilitando leitura e manutenção.
@@ -91,4 +89,4 @@ TROCO: R$ 9.20
 
 ---
 
-Projeto feito para fins de estudo e prática de lógica de programação em Python. 🐍
+Projeto feito para fins de estudo e prática de lógica de programação em Python.
