@@ -112,7 +112,7 @@ def iniciar_caixa():
     total = 0.0
 
     while True:
-        codigo = input("\nCódigo do produto (ou 'F' para finalizar): ").strip().upper()
+        codigo = input("\nCódigo do produto ou 'F' para finalizar: ").strip().upper()
 
         if codigo == "F":
             break
